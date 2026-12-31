@@ -635,4 +635,4 @@ s.onclick=function(){a.pause();a.currentTime=0;tick()};
 r.onclick=function(){var slow=a.playbackRate===1;a.playbackRate=slow?.75:1;r.textContent=slow?'1x':'0.75x'};
 bk.onclick=function(){a.currentTime=Math.max(0,a.currentTime-5)};fw.onclick=function(){a.currentTime=Math.min(a.duration||0,a.currentTime+5)};
 sk.oninput=function(){if(a.duration)a.currentTime=sk.value/1000*a.duration}});
-setInterval(function(){document.querySelectorAll('.ap audio').forEach(function(a){if(!a.paused&&a.closest('.slide').offsetParent===null)a.pause()})},250)})()</script></body></html>
+setInterval(function(){document.querySelectorAll('.ap audio').forEach(function(a){if(!a.paused&&a.closest('.slide').offsetParent===null)a.pause()})},250)})()</script><a id="homebtn" href="index.html" style="position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:99999;background:#fff;color:#5b3fd0;font:700 15px Arial,sans-serif;text-decoration:none;padding:6px 16px;border-radius:999px;box-shadow:0 2px 10px #0003">🏠 Home</a></body></html>
